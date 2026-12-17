@@ -1,4 +1,4 @@
-### Hi, I'm Riya 👋
+### Hi, I'm Riya 
 
 I'm at Stanford, working where AI meets health and biology: how agents behave on long, high-stakes tasks, whether models' reasoning can be trusted, and what data can tell us about the body.
 
